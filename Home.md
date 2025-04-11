@@ -81,7 +81,7 @@ python main.py
   </a>
 </p>
 
-### References
+## References
 
 >   **"Simulating Natural Selection"** – _Primer Blobs_ ([YouTube](https://youtu.be/0ZGbIKd0XrM))  
 
