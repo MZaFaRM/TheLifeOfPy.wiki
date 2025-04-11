@@ -73,6 +73,14 @@ pip install -r requirements.txt
 python main.py
 ```
 
+## Video
+
+<p align="center">
+  <a href="https://youtu.be/h_OTqW3HPX8">
+    <img src="https://github.com/MZaFaRM/PetriPixel/blob/main/docs/home.png" alt="Watch the demo" />
+  </a>
+</p>
+
 ### References
 
 >   **"Simulating Natural Selection"** – _Primer Blobs_ ([YouTube](https://youtu.be/0ZGbIKd0XrM))  
