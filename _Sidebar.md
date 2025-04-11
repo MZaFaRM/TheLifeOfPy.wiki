@@ -11,3 +11,5 @@
   - [Sensors & Actuators](Neural-Network#sensors--actuators)
   - [Examples](Neural-Network#example-neural-networks)
 - [License](https://github.com/MZaFaRM/PetriPixel/blob/main/LICENSE)
+
+---
