@@ -77,7 +77,7 @@ python main.py
 
 <p align="center">
   <a href="https://youtu.be/h_OTqW3HPX8">
-    <img src="https://github.com/MZaFaRM/PetriPixel/blob/main/docs/home.png" alt="Watch the demo" />
+    <img src="https://github.com/MZaFaRM/PetriPixel/blob/main/docs/images/home.png" alt="Watch the demo" />
   </a>
 </p>
 
