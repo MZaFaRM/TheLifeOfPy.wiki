@@ -1,14 +1,14 @@
-# PetriPixel
+# TheLifeOfPy
 
-![Home Screen](https://github.com/MZaFaRM/PetriPixel/blob/main/docs/images/home-beautified.png)
+![Home Screen](https://github.com/MZaFaRM/TheLifeOfPy/blob/main/docs/images/home-beautified.png)
 
 Inspired by the works of [@PrimerBlobs](https://www.youtube.com/@PrimerBlobs), [@davidrandallmiller](https://www.youtube.com/@davidrandallmiller), and [@3Blue1Brown](https://www.youtube.com/@3Blue1Brown), I’ve wanted to build something like this for a long time My BTech final project felt like the perfect excuse to finally do it.
 
-So, here’s **PetriPixel**—my attempt at creating a digital petri dish where you can create organisms by customizing their **phenotypic and genotypic traits** (like neural networks, size, color, and defense mechanisms) and release them into an environment to see how they interact.
+So, here’s **TheLifeOfPy**—my attempt at creating a digital petri dish where you can create organisms by customizing their **phenotypic and genotypic traits** (like neural networks, size, color, and defense mechanisms) and release them into an environment to see how they interact.
 
 ## Key Features
 
-![Laboratory](https://github.com/MZaFaRM/PetriPixel/blob/main/docs/images/lab-beautified.png)
+![Laboratory](https://github.com/MZaFaRM/TheLifeOfPy/blob/main/docs/images/lab-beautified.png)
 
 -   **Create Various Creatures**
 
@@ -26,7 +26,7 @@ So, here’s **PetriPixel**—my attempt at creating a digital petri dish where 
 
 ### 📥 **Get the Latest Release (Recommended)**
 
-For the easiest setup, download the latest standalone runner from the **[Releases](https://github.com/MZaFaRM/PetriPixel/releases/)** section. No additional installation is required—just run the executable!
+For the easiest setup, download the latest standalone runner from the **[Releases](https://github.com/MZaFaRM/TheLifeOfPy/releases/)** section. No additional installation is required—just run the executable!
 
 ### 🛠 **Run from Source**
 
@@ -41,8 +41,8 @@ If you want to run the project from source, follow these steps:
 #### **2. Clone the Repository**
 
 ```bash
-git clone https://github.com/MZaFaRM/PetriPixel.git
-cd PetriPixel
+git clone https://github.com/MZaFaRM/TheLifeOfPy.git
+cd TheLifeOfPy
 ```
 
 #### **3. Create & Activate a Virtual Environment (Optional but Recommended)**
@@ -77,7 +77,7 @@ python main.py
 
 <p align="center">
   <a href="https://youtu.be/h_OTqW3HPX8">
-    <img src="https://github.com/MZaFaRM/PetriPixel/blob/main/docs/images/home.png" alt="Watch the demo" />
+    <img src="https://github.com/MZaFaRM/TheLifeOfPy/blob/main/docs/images/home.png" alt="Watch the demo" />
   </a>
 </p>
 
@@ -95,6 +95,6 @@ Taught me a good chunk about building Neural Networks.
 
 ## License
 
-This project is licensed under the **MIT License**. See the full license text [here](https://github.com/MZaFaRM/PetriPixel/blob/main/LICENSE).
+This project is licensed under the **MIT License**. See the full license text [here](https://github.com/MZaFaRM/TheLifeOfPy/blob/main/LICENSE).
 
 ---
