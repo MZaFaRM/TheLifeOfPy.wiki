@@ -1,8 +1,8 @@
 # Neural Network  
 
-<img src="https://github.com/MZaFaRM/PetriPixel/blob/main/docs/images/neural.png">  
+<img src="https://github.com/MZaFaRM/TheLifeOfPy/blob/main/docs/images/neural.png">  
 
-The **Neural Network** in PetriPixel determines how creatures process sensory input and choose actions. Each sensor and its connections function as a **forest of trees**, where each tree independently processes inputs.  
+The **Neural Network** in TheLifeOfPy determines how creatures process sensory input and choose actions. Each sensor and its connections function as a **forest of trees**, where each tree independently processes inputs.  
 
 > The actuators with values equal to the highest activation in a tree are selected, and their corresponding actions are performed.  
 
@@ -138,7 +138,7 @@ If food is nearby, the creature eats food; otherwise, it wanders.
 | **FDi**    | 1          | **Mv**       |
 | **FDi**    | -1         | **Eat**      |
 
-<img src="https://github.com/MZaFaRM/PetriPixel/blob/main/docs/images/example-1.png">
+<img src="https://github.com/MZaFaRM/TheLifeOfPy/blob/main/docs/images/example-1.png">
 
 ---
 
@@ -152,7 +152,7 @@ If the mouse pointer is near, the creature moves towards it; if food is nearby, 
 | **MsD**    | -1         | **MvM**      |
 | **FDi**    | -1         | **Eat**      |
 
-<img src="https://github.com/MZaFaRM/PetriPixel/blob/main/docs/images/example-2.png">
+<img src="https://github.com/MZaFaRM/TheLifeOfPy/blob/main/docs/images/example-2.png">
 
 ---
 
@@ -168,6 +168,6 @@ If an organism of another species is nearby, the creature moves towards it and a
 | **ODi**    | 1          | **DDe**      |
 | **ODi**    | 1          | **Mv**       |
 
-<img src="https://github.com/MZaFaRM/PetriPixel/blob/main/docs/images/example-3.png">
+<img src="https://github.com/MZaFaRM/TheLifeOfPy/blob/main/docs/images/example-3.png">
 
 
