@@ -1,8 +1,8 @@
 # Homepage
 
-![Home](https://github.com/MZaFaRM/PetriPixel/blob/main/docs/images/home.png)  
+![Home](https://github.com/MZaFaRM/TheLifeOfPy/blob/main/docs/images/home.png)  
 
-The **homepage** serves as the central hub of PetriPixel. It includes:  
+The **homepage** serves as the central hub of TheLifeOfPy. It includes:  
 - The **environment** where your organisms live and interact.  
 - A **sidebar** for navigating to graphs, documentation, and the **Laboratory**, where new creatures are designed.  
 - Additional functionalities to control and monitor your simulation.  
@@ -11,13 +11,13 @@ The **homepage** serves as the central hub of PetriPixel. It includes:
 
 ### Environment 
 
-<img src="https://github.com/MZaFaRM/PetriPixel/blob/main/docs/images/environment.png" width="500">
+<img src="https://github.com/MZaFaRM/TheLifeOfPy/blob/main/docs/images/environment.png" width="500">
 
 The **environment** is where organisms live, move, and interact. It also contains **plant shrubs**, which serve as a vital energy source.  
 
 #### Plants
 
-<img src="https://github.com/MZaFaRM/PetriPixel/blob/main/docs/images/plants.png" width="200"> 
+<img src="https://github.com/MZaFaRM/TheLifeOfPy/blob/main/docs/images/plants.png" width="200"> 
 
 Plants appear as tiny green dots and are the **primary energy source** for organisms. Currently, consuming plants is the only way for creatures to regain energy.  
 
@@ -27,7 +27,7 @@ Plants appear as tiny green dots and are the **primary energy source** for organ
 
 You can access the Laboratory from the **sidebar** by selecting **`Create Organism`**.  
 
-![Attributes](https://github.com/MZaFaRM/PetriPixel/blob/main/docs/images/attrs.png)  
+![Attributes](https://github.com/MZaFaRM/TheLifeOfPy/blob/main/docs/images/attrs.png)  
 
 ## Attributes Lab
 
@@ -85,7 +85,7 @@ The **Attributes Lab** allows you to define the **physical traits** of your orga
 
 ## Neural Lab
 
-![Neural Lab](https://github.com/MZaFaRM/PetriPixel/blob/main/docs/images/neural.png)
+![Neural Lab](https://github.com/MZaFaRM/TheLifeOfPy/blob/main/docs/images/neural.png)
 
 In the **Neural Lab**, you define how your organisms behave by configuring their **sensors, actuators, and neural connections**. These connections include **hidden neurons, bias neurons, and weights**, determining how the organism processes information and reacts to its environment.  
 
